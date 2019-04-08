@@ -1,6 +1,6 @@
 NoteBook for problems in Leetcode:
 * [25. Reverse Nodes in k Group](https://github.com/pangeneral/leetcode-notebook/wiki/25.-Reverse-Nodes-in-k-Group)
-* [45. Jump Game II](https://github.com/pangeneral/leetcode-notebook/wiki/45.-Jump-Game-II)
+* [45. Jump Game II](https://github.com/pangeneral/leetcode-notebook/wiki/45.-Jump-Game-II) ([1024. Video Stitching](https://github.com/pangeneral/leetcode-notebook/wiki/1024.-Video-Stitching))
 * [57. Insert Interval](https://github.com/pangeneral/leetcode-notebook/wiki/57.-Insert-Interval)
 * [1023. Camelcase Matching](https://github.com/pangeneral/leetcode-notebook/wiki/1023.-Camelcase-Matching)
 * [1024. Video Stitching](https://github.com/pangeneral/leetcode-notebook/wiki/1024.-Video-Stitching)
