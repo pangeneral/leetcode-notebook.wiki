@@ -1,6 +1,7 @@
 NoteBook for problems in Leetcode:
 * [25. Reverse Nodes in k Group](https://github.com/pangeneral/leetcode-notebook/wiki/25.-Reverse-Nodes-in-k-Group)
 * [41. First Missing Positive](https://github.com/pangeneral/leetcode-notebook/wiki/41.-First-Missing-Positive)
+* [42. Trapping Rain Water](https://github.com/pangeneral/leetcode-notebook/wiki/42.-Trapping-Rain-Water)
 * [44. Wildcard Matching](https://github.com/pangeneral/leetcode-notebook/wiki/44.-Wildcard-Matching)
 * [45. Jump Game II](https://github.com/pangeneral/leetcode-notebook/wiki/45.-Jump-Game-II) 
 * [57. Insert Interval](https://github.com/pangeneral/leetcode-notebook/wiki/57.-Insert-Interval)
