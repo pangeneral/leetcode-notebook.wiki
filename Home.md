@@ -6,6 +6,7 @@ NoteBook for problems in Leetcode:
 * [45. Jump Game II](https://github.com/pangeneral/leetcode-notebook/wiki/45.-Jump-Game-II) 
 * [57. Insert Interval](https://github.com/pangeneral/leetcode-notebook/wiki/57.-Insert-Interval)
 * [72. Edit Distance](https://github.com/pangeneral/leetcode-notebook/wiki/72.-Edit-Distance)
+* [75. Sort Colors](https://github.com/pangeneral/leetcode-notebook/wiki/75.-Sort-Colors)
 * [76. Minimum Window Substring](https://github.com/pangeneral/leetcode-notebook/wiki/76.-Minimum-Window-Substring)
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [124. Binary Tree Maximum Path Sum](https://github.com/pangeneral/leetcode-notebook/wiki/124.-Binary-Tree-Maximum-Path-Sum)
