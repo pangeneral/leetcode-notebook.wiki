@@ -10,6 +10,7 @@ NoteBook for problems in Leetcode:
 * [76. Minimum Window Substring](https://github.com/pangeneral/leetcode-notebook/wiki/76.-Minimum-Window-Substring)
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [124. Binary Tree Maximum Path Sum](https://github.com/pangeneral/leetcode-notebook/wiki/124.-Binary-Tree-Maximum-Path-Sum)
+* [128. Longest Consecutive Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/128.-Longest-Consecutive-Sequence)
 * [893. Groups of Special Equivalent Strings](https://github.com/pangeneral/leetcode-notebook/wiki/893.-Groups-of-Special-Equivalent-Strings)
 * [1023. Camelcase Matching](https://github.com/pangeneral/leetcode-notebook/wiki/1023.-Camelcase-Matching)
 * [1024. Video Stitching](https://github.com/pangeneral/leetcode-notebook/wiki/1024.-Video-Stitching)
