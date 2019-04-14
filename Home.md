@@ -13,6 +13,7 @@ NoteBook for problems in Leetcode:
 * [128. Longest Consecutive Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/128.-Longest-Consecutive-Sequence)
 * [139. Word Break](https://github.com/pangeneral/leetcode-notebook/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/pangeneral/leetcode-notebook/wiki/140.-Word-Break-II)
+* [146. LRU Cache](https://github.com/pangeneral/leetcode-notebook/wiki/146.-LRU-Cache)
 * [893. Groups of Special Equivalent Strings](https://github.com/pangeneral/leetcode-notebook/wiki/893.-Groups-of-Special-Equivalent-Strings)
 * [1023. Camelcase Matching](https://github.com/pangeneral/leetcode-notebook/wiki/1023.-Camelcase-Matching)
 * [1024. Video Stitching](https://github.com/pangeneral/leetcode-notebook/wiki/1024.-Video-Stitching)
