@@ -19,6 +19,7 @@ NoteBook for problems in Leetcode:
 * [212. Word Search II](https://github.com/pangeneral/leetcode-notebook/wiki/212.-Word-Search-II)
 * [239. Sliding Window Maximum](https://github.com/pangeneral/leetcode-notebook/wiki/239.-Sliding-Window-Maximum)
 * [297. Serialize and Deserialize Binary Tree](https://github.com/pangeneral/leetcode-notebook/wiki/297.-Serialize-and-Deserialize-Binary-Tree)
+* [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 * [893. Groups of Special Equivalent Strings](https://github.com/pangeneral/leetcode-notebook/wiki/893.-Groups-of-Special-Equivalent-Strings)
 * [1015. Smallest Integer Divisible by K](https://github.com/pangeneral/leetcode-notebook/wiki/1015.-Smallest-Integer-Divisible-by-K)
 * [1023. Camelcase Matching](https://github.com/pangeneral/leetcode-notebook/wiki/1023.-Camelcase-Matching)
