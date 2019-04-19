@@ -18,6 +18,7 @@ NoteBook for problems in Leetcode:
 * [208. Implement Trie (Prefix Tree)](https://github.com/pangeneral/leetcode-notebook/wiki/208.-Implement-Trie-(Prefix-Tree))
 * [212. Word Search II](https://github.com/pangeneral/leetcode-notebook/wiki/212.-Word-Search-II)
 * [239. Sliding Window Maximum](https://github.com/pangeneral/leetcode-notebook/wiki/239.-Sliding-Window-Maximum)
+* [295. Find Median from Data Stream](https://github.com/pangeneral/leetcode-notebook/wiki/295.-Find-Median-from-Data-Stream)
 * [297. Serialize and Deserialize Binary Tree](https://github.com/pangeneral/leetcode-notebook/wiki/297.-Serialize-and-Deserialize-Binary-Tree)
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 * [893. Groups of Special Equivalent Strings](https://github.com/pangeneral/leetcode-notebook/wiki/893.-Groups-of-Special-Equivalent-Strings)
