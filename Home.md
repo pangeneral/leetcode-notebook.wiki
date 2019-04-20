@@ -5,6 +5,7 @@ NoteBook for problems in Leetcode:
 * [44. Wildcard Matching](https://github.com/pangeneral/leetcode-notebook/wiki/44.-Wildcard-Matching)
 * [45. Jump Game II](https://github.com/pangeneral/leetcode-notebook/wiki/45.-Jump-Game-II) 
 * [57. Insert Interval](https://github.com/pangeneral/leetcode-notebook/wiki/57.-Insert-Interval)
+* [60. Permutation Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/60.-Permutation-Sequence)
 * [72. Edit Distance](https://github.com/pangeneral/leetcode-notebook/wiki/72.-Edit-Distance)
 * [75. Sort Colors](https://github.com/pangeneral/leetcode-notebook/wiki/75.-Sort-Colors)
 * [76. Minimum Window Substring](https://github.com/pangeneral/leetcode-notebook/wiki/76.-Minimum-Window-Substring)
