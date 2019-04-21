@@ -23,6 +23,7 @@ NoteBook for problems in Leetcode:
 * [295. Find Median from Data Stream](https://github.com/pangeneral/leetcode-notebook/wiki/295.-Find-Median-from-Data-Stream)
 * [297. Serialize and Deserialize Binary Tree](https://github.com/pangeneral/leetcode-notebook/wiki/297.-Serialize-and-Deserialize-Binary-Tree)
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
+* [842. Split Array into Fibonacci Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/842.-Split-Array-into-Fibonacci-Sequence)
 * [893. Groups of Special Equivalent Strings](https://github.com/pangeneral/leetcode-notebook/wiki/893.-Groups-of-Special-Equivalent-Strings)
 * [1015. Smallest Integer Divisible by K](https://github.com/pangeneral/leetcode-notebook/wiki/1015.-Smallest-Integer-Divisible-by-K)
 * [1023. Camelcase Matching](https://github.com/pangeneral/leetcode-notebook/wiki/1023.-Camelcase-Matching)
