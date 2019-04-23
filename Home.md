@@ -14,6 +14,7 @@ NoteBook for problems in Leetcode:
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [124. Binary Tree Maximum Path Sum](https://github.com/pangeneral/leetcode-notebook/wiki/124.-Binary-Tree-Maximum-Path-Sum)
 * [128. Longest Consecutive Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/128.-Longest-Consecutive-Sequence)
+* [130. Surrounded Regions](https://github.com/pangeneral/leetcode-notebook/wiki/130.-Surrounded-Regions)
 * [139. Word Break](https://github.com/pangeneral/leetcode-notebook/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/pangeneral/leetcode-notebook/wiki/140.-Word-Break-II)
 * [145. Binary Tree Postorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/145.-Binary-Tree-Postorder-Traversal)
