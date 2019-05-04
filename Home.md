@@ -17,6 +17,7 @@ NoteBook for problems in Leetcode:
 * [127. Word Ladder](https://github.com/pangeneral/leetcode-notebook/wiki/127.-Word-Ladder)
 * [128. Longest Consecutive Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/128.-Longest-Consecutive-Sequence)
 * [130. Surrounded Regions](https://github.com/pangeneral/leetcode-notebook/wiki/130.-Surrounded-Regions)
+* [132. Palindrome Partitioning II](https://github.com/pangeneral/leetcode-notebook/wiki/132.-Palindrome-Partitioning-II)
 * [139. Word Break](https://github.com/pangeneral/leetcode-notebook/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/pangeneral/leetcode-notebook/wiki/140.-Word-Break-II)
 * [145. Binary Tree Postorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/145.-Binary-Tree-Postorder-Traversal)
