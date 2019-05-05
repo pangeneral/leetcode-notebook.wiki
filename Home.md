@@ -1,5 +1,6 @@
 NoteBook for problems in Leetcode:
 * [25. Reverse Nodes in k Group](https://github.com/pangeneral/leetcode-notebook/wiki/25.-Reverse-Nodes-in-k-Group)
+* [30. Substring with Concatenation of All Words](https://github.com/pangeneral/leetcode-notebook/wiki/30.-Substring-with-Concatenation-of-All-Words)
 * [32. Longest Valid Parentheses](https://github.com/pangeneral/leetcode-notebook/wiki/32.-Longest-Valid-Parentheses)
 * [41. First Missing Positive](https://github.com/pangeneral/leetcode-notebook/wiki/41.-First-Missing-Positive)
 * [42. Trapping Rain Water](https://github.com/pangeneral/leetcode-notebook/wiki/42.-Trapping-Rain-Water)
