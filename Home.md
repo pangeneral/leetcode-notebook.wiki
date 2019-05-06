@@ -29,6 +29,7 @@ NoteBook for problems in Leetcode:
 * [239. Sliding Window Maximum](https://github.com/pangeneral/leetcode-notebook/wiki/239.-Sliding-Window-Maximum)
 * [295. Find Median from Data Stream](https://github.com/pangeneral/leetcode-notebook/wiki/295.-Find-Median-from-Data-Stream)
 * [297. Serialize and Deserialize Binary Tree](https://github.com/pangeneral/leetcode-notebook/wiki/297.-Serialize-and-Deserialize-Binary-Tree)
+* [312. Burst Balloons](https://github.com/pangeneral/leetcode-notebook/wiki/312.-Burst-Balloons)
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 * [472. Concatenated Words](https://github.com/pangeneral/leetcode-notebook/wiki/472.-Concatenated-Words)
 * [721. Accounts Merge](https://github.com/pangeneral/leetcode-notebook/wiki/721.-Accounts-Merge)
