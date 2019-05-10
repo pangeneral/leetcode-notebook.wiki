@@ -35,6 +35,7 @@ NoteBook for problems in Leetcode:
 * [556. Next Greater Element III](https://github.com/pangeneral/leetcode-notebook/wiki/556.-Next-Greater-Element-III)
 * [721. Accounts Merge](https://github.com/pangeneral/leetcode-notebook/wiki/721.-Accounts-Merge)
 * [738. Monotone Increasing Digits](https://github.com/pangeneral/leetcode-notebook/wiki/738.-Monotone-Increasing-Digits)
+* [752. Open the Lock](https://github.com/pangeneral/leetcode-notebook/wiki/752.-Open-the-Lock)
 * [781. Rabbits in Forest](https://github.com/pangeneral/leetcode-notebook/wiki/781.-Rabbits-in-Forest)
 * [785. Is Graph Bipartite?](https://github.com/pangeneral/leetcode-notebook/wiki/785.-Is-Graph-Bipartite%3F)
 * [842. Split Array into Fibonacci Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/842.-Split-Array-into-Fibonacci-Sequence)
