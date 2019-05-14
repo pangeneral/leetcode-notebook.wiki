@@ -33,6 +33,7 @@ NoteBook for problems in Leetcode:
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 * [472. Concatenated Words](https://github.com/pangeneral/leetcode-notebook/wiki/472.-Concatenated-Words)
 * [556. Next Greater Element III](https://github.com/pangeneral/leetcode-notebook/wiki/556.-Next-Greater-Element-III)
+* [648. Replace Words](https://github.com/pangeneral/leetcode-notebook/wiki/648.-Replace-Words)
 * [721. Accounts Merge](https://github.com/pangeneral/leetcode-notebook/wiki/721.-Accounts-Merge)
 * [738. Monotone Increasing Digits](https://github.com/pangeneral/leetcode-notebook/wiki/738.-Monotone-Increasing-Digits)
 * [743. Network Delay Time](https://github.com/pangeneral/leetcode-notebook/wiki/743.-Network-Delay-Time)
