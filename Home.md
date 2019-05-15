@@ -38,6 +38,7 @@ NoteBook for problems in Leetcode:
 * [738. Monotone Increasing Digits](https://github.com/pangeneral/leetcode-notebook/wiki/738.-Monotone-Increasing-Digits)
 * [743. Network Delay Time](https://github.com/pangeneral/leetcode-notebook/wiki/743.-Network-Delay-Time)
 * [752. Open the Lock](https://github.com/pangeneral/leetcode-notebook/wiki/752.-Open-the-Lock)
+* [756. Pyramid Transition Matrix](https://github.com/pangeneral/leetcode-notebook/wiki/756.-Pyramid-Transition-Matrix)
 * [781. Rabbits in Forest](https://github.com/pangeneral/leetcode-notebook/wiki/781.-Rabbits-in-Forest)
 * [785. Is Graph Bipartite?](https://github.com/pangeneral/leetcode-notebook/wiki/785.-Is-Graph-Bipartite%3F)
 * [842. Split Array into Fibonacci Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/842.-Split-Array-into-Fibonacci-Sequence)
