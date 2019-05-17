@@ -14,6 +14,7 @@ NoteBook for problems in Leetcode:
 * [76. Minimum Window Substring](https://github.com/pangeneral/leetcode-notebook/wiki/76.-Minimum-Window-Substring)
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [87. Scramble String](https://github.com/pangeneral/leetcode-notebook/wiki/87.-Scramble-String)
+* [115. Distinct Subsequences](https://github.com/pangeneral/leetcode-notebook/wiki/115.-Distinct-Subsequences)
 * [124. Binary Tree Maximum Path Sum](https://github.com/pangeneral/leetcode-notebook/wiki/124.-Binary-Tree-Maximum-Path-Sum)
 * [127. Word Ladder](https://github.com/pangeneral/leetcode-notebook/wiki/127.-Word-Ladder)
 * [128. Longest Consecutive Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/128.-Longest-Consecutive-Sequence)
