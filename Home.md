@@ -24,6 +24,7 @@ NoteBook for problems in Leetcode:
 * [140. Word Break II](https://github.com/pangeneral/leetcode-notebook/wiki/140.-Word-Break-II)
 * [145. Binary Tree Postorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/145.-Binary-Tree-Postorder-Traversal)
 * [146. LRU Cache](https://github.com/pangeneral/leetcode-notebook/wiki/146.-LRU-Cache)
+* [153. Find Minimum in Rotated Sorted Array](https://github.com/pangeneral/leetcode-notebook/wiki/153.-Find-Minimum-in-Rotated-Sorted-Array)
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/pangeneral/leetcode-notebook/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV)
 * [208. Implement Trie (Prefix Tree)](https://github.com/pangeneral/leetcode-notebook/wiki/208.-Implement-Trie-(Prefix-Tree))
 * [212. Word Search II](https://github.com/pangeneral/leetcode-notebook/wiki/212.-Word-Search-II)
