@@ -54,3 +54,4 @@ NoteBook for problems in Leetcode:
 * [1024. Video Stitching](https://github.com/pangeneral/leetcode-notebook/wiki/1024.-Video-Stitching)
 * [1027. Longest Arithmetic Sequence](https://github.com/pangeneral/leetcode-notebook/wiki/1027.-Longest-Arithmetic-Sequence)
 * [ 1032. Stream of Characters](https://github.com/pangeneral/leetcode-notebook/wiki/1032.-Stream-of-Characters)
+* [1054. Distant Barcodes](https://github.com/pangeneral/leetcode-notebook/wiki/1054.-Distant-Barcodes)
