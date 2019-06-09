@@ -13,6 +13,7 @@ NoteBook for problems in Leetcode:
 * [72. Edit Distance](https://github.com/pangeneral/leetcode-notebook/wiki/72.-Edit-Distance)
 * [75. Sort Colors](https://github.com/pangeneral/leetcode-notebook/wiki/75.-Sort-Colors)
 * [76. Minimum Window Substring](https://github.com/pangeneral/leetcode-notebook/wiki/76.-Minimum-Window-Substring)
+* [78. Subsets](https://github.com/pangeneral/leetcode-notebook/wiki/78.-Subsets)
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [87. Scramble String](https://github.com/pangeneral/leetcode-notebook/wiki/87.-Scramble-String)
 * [115. Distinct Subsequences](https://github.com/pangeneral/leetcode-notebook/wiki/115.-Distinct-Subsequences)
