@@ -38,6 +38,7 @@ NoteBook for problems in Leetcode:
 * [312. Burst Balloons](https://github.com/pangeneral/leetcode-notebook/wiki/312.-Burst-Balloons)
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
 * [472. Concatenated Words](https://github.com/pangeneral/leetcode-notebook/wiki/472.-Concatenated-Words)
+* [486. Predict the Winner](https://github.com/pangeneral/leetcode-notebook/wiki/486.-Predict-the-Winner)
 * [494. Target Sum](https://github.com/pangeneral/leetcode-notebook/wiki/494.-Target-Sum)
 * [556. Next Greater Element III](https://github.com/pangeneral/leetcode-notebook/wiki/556.-Next-Greater-Element-III)
 * [648. Replace Words](https://github.com/pangeneral/leetcode-notebook/wiki/648.-Replace-Words)
