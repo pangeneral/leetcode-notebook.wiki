@@ -60,3 +60,4 @@ NoteBook for problems in Leetcode:
 * [1032. Stream of Characters](https://github.com/pangeneral/leetcode-notebook/wiki/1032.-Stream-of-Characters)
 * [1054. Distant Barcodes](https://github.com/pangeneral/leetcode-notebook/wiki/1054.-Distant-Barcodes)
 * [1079. Letter Tile Possibilities](https://github.com/pangeneral/leetcode-notebook/wiki/5087.-Letter-Tile-Possibilities)
+* [1094. Car Pooling](https://github.com/pangeneral/leetcode-notebook/wiki/1094.-Car-Pooling)
