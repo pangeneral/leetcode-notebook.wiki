@@ -26,6 +26,7 @@ NoteBook for problems in Leetcode:
 * [132. Palindrome Partitioning II](https://github.com/pangeneral/leetcode-notebook/wiki/132.-Palindrome-Partitioning-II)
 * [139. Word Break](https://github.com/pangeneral/leetcode-notebook/wiki/139.-Word-Break)
 * [140. Word Break II](https://github.com/pangeneral/leetcode-notebook/wiki/140.-Word-Break-II)
+* [144. Binary Tree Preorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/144.-Binary-Tree-Preorder-Traversal)
 * [145. Binary Tree Postorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/145.-Binary-Tree-Postorder-Traversal)
 * [146. LRU Cache](https://github.com/pangeneral/leetcode-notebook/wiki/146.-LRU-Cache)
 * [153. Find Minimum in Rotated Sorted Array](https://github.com/pangeneral/leetcode-notebook/wiki/153.-Find-Minimum-in-Rotated-Sorted-Array)
