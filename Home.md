@@ -17,6 +17,7 @@ NoteBook for problems in Leetcode:
 * [84. Largest Rectangle in Histogram](https://github.com/pangeneral/leetcode-notebook/wiki/84.-Largest-Rectangle-in-Histogram)
 * [87. Scramble String](https://github.com/pangeneral/leetcode-notebook/wiki/87.-Scramble-String)
 * [90. Subsets II](https://github.com/pangeneral/leetcode-notebook/wiki/90.-Subsets-II)
+* [94. Binary Tree Inorder Traversal](https://github.com/pangeneral/leetcode-notebook/wiki/94.-Binary-Tree-Inorder-Traversal)
 * [115. Distinct Subsequences](https://github.com/pangeneral/leetcode-notebook/wiki/115.-Distinct-Subsequences)
 * [124. Binary Tree Maximum Path Sum](https://github.com/pangeneral/leetcode-notebook/wiki/124.-Binary-Tree-Maximum-Path-Sum)
 * [127. Word Ladder](https://github.com/pangeneral/leetcode-notebook/wiki/127.-Word-Ladder)
