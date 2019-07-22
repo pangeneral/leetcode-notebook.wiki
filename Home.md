@@ -32,6 +32,7 @@ NoteBook for problems in Leetcode:
 * [153. Find Minimum in Rotated Sorted Array](https://github.com/pangeneral/leetcode-notebook/wiki/153.-Find-Minimum-in-Rotated-Sorted-Array)
 * [164. Maximum Gap](https://github.com/pangeneral/leetcode-notebook/wiki/164.-Maximum-Gap)
 * [188. Best Time to Buy and Sell Stock IV](https://github.com/pangeneral/leetcode-notebook/wiki/188.-Best-Time-to-Buy-and-Sell-Stock-IV)
+* [207. Course Schedule](https://leetcode.com/problems/course-schedule/)
 * [208. Implement Trie (Prefix Tree)](https://github.com/pangeneral/leetcode-notebook/wiki/208.-Implement-Trie-(Prefix-Tree))
 * [212. Word Search II](https://github.com/pangeneral/leetcode-notebook/wiki/212.-Word-Search-II)
 * [239. Sliding Window Maximum](https://github.com/pangeneral/leetcode-notebook/wiki/239.-Sliding-Window-Maximum)
