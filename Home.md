@@ -40,6 +40,7 @@ NoteBook for problems in Leetcode:
 * [297. Serialize and Deserialize Binary Tree](https://github.com/pangeneral/leetcode-notebook/wiki/297.-Serialize-and-Deserialize-Binary-Tree)
 * [312. Burst Balloons](https://github.com/pangeneral/leetcode-notebook/wiki/312.-Burst-Balloons)
 * [315. Count of Smaller Numbers After Self](https://github.com/pangeneral/leetcode-notebook/wiki/315.-Count-of-Smaller-Numbers-After-Self)
+* [316. Remove Duplicate Letters](https://github.com/pangeneral/leetcode-notebook/wiki/316.-Remove-Duplicate-Letters)
 * [472. Concatenated Words](https://github.com/pangeneral/leetcode-notebook/wiki/472.-Concatenated-Words)
 * [486. Predict the Winner](https://github.com/pangeneral/leetcode-notebook/wiki/486.-Predict-the-Winner)
 * [494. Target Sum](https://github.com/pangeneral/leetcode-notebook/wiki/494.-Target-Sum)
